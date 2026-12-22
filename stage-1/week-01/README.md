@@ -2,6 +2,8 @@
 
 **Goal:** make all the tests for `week01.py` pass, with code you wrote and can explain.
 
+**New to this?** [LESSONS.md](LESSONS.md) explains every exercise with a worked example and hints. [SOLUTIONS.md](SOLUTIONS.md) has explained answers for afterwards.
+
 ## Session 1: setup (2 hours)
 
 1. Install Python 3.12 or newer from [python.org](https://www.python.org/downloads/). On Windows, tick **Add Python to PATH**.
@@ -77,7 +79,7 @@ print(total)   # 120.0
 - The indented lines belong to the function. Use 4 spaces.
 - `return` hands a value back to the caller. `print` only shows it on screen. **The exercises need `return`.** Mixing these up is the most common beginner mistake.
 
-Do exercises 1 to 3 in `week01.py`.
+Read lessons 1 to 3 in [LESSONS.md](LESSONS.md), doing each exercise in `week01.py` straight after its lesson.
 
 ## Session 4: decisions (2 hours)
 
@@ -95,7 +97,7 @@ def order_size(amount):
 
 `None` is Python's "no value", similar to SQL's `NULL`. Unlike in SQL, dividing by zero **stops the program with an error**, so check first.
 
-Do exercises 4 to 6.
+Do lessons and exercises 4 to 6 in [LESSONS.md](LESSONS.md).
 
 ## Session 5: finish and reflect (2 hours)
 
